@@ -6,6 +6,7 @@ import Nexora from "../assets/images/Nexora.png"
 import React from "../assets/images/React.png"
 import SRBilling from "../assets/images/SRBilling.png"
 import Swingo from "../assets/images/Swingo.png";
+import PSNPortal from "../assets/images/PSNPortal.png";
 
 import Ai from "../assets/images/ai.png"
 import { HiAcademicCap } from "react-icons/hi"
@@ -432,6 +433,157 @@ export const allSkills: AllSkillData[] = [
 ];
 
 export const projectsData: ProjectCardProps[] = [
+    {
+        title: "PSN Project Attendance & Review Portal",
+        slug: "PSN Project Portal",
+        github: "https://github.com/Surya-7666/psn-cse-project-portal",
+        live: "https://your-vercel-url.vercel.app/",
+        description:
+            "A mobile-first institutional MERN stack portal built for the Department of CSE at PSN Institute of Higher Education and Research to streamline final-year project attendance, review tracking, one-tap WhatsApp absentee alerts, HOD administration, and Monday-to-Friday Excel reporting.",
+        status: "LIVE",
+        image: PSNPortal,
+
+        techStack: [
+            "React.js",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "Mongoose",
+            "JWT Authentication",
+            "Tailwind CSS",
+            "Axios",
+            "SheetJS (xlsx)",
+            "Vite"
+        ],
+
+        productDetail: {
+            description: [
+                "PSN Project Attendance & Review Portal is a full-stack institutional web application built for the Department of Computer Science and Engineering at PSN Institute of Higher Education and Research to manage daily final-year project attendance and review progress.",
+                "The portal provides a zero-login mobile-first workspace for all 13 Project Guides alongside a session-protected HOD / Admin dashboard managing 77 IV-CSE students.",
+                "Project Guides can mark daily Present, Absent, or On-Duty (OD) statuses with automatic post-submission locking and share formatted absentee lists directly to WhatsApp in a single tap.",
+                "The HOD / Admin portal supports attendance overrides with audit indicators, shortage (<75%) and Zeroth Review absentee filtering, guide/student CRUD management, and automated Monday-to-Friday Excel (.xlsx) report generation.",
+                "The primary objective of the platform is to replace manual paper registers with an instant, transparent, and mobile-friendly attendance and project monitoring workflow for faculty and department leadership."
+            ],
+
+            techStack: [
+                {
+                    title: "Frontend",
+                    data: [
+                        "React.js",
+                        "React Router",
+                        "Tailwind CSS",
+                        "Vite",
+                        "Axios",
+                        "Lucide React",
+                        "SheetJS (xlsx)"
+                    ]
+                },
+
+                {
+                    title: "Backend",
+                    data: [
+                        "Node.js",
+                        "Express.js",
+                        "REST API",
+                        "JWT Authentication",
+                        "Bcrypt"
+                    ]
+                },
+
+                {
+                    title: "Database",
+                    data: [
+                        "MongoDB Atlas",
+                        "Mongoose"
+                    ]
+                },
+
+                {
+                    title: "Tools",
+                    data: [
+                        "Git",
+                        "GitHub",
+                        "Vercel",
+                        "Render",
+                        "Postman",
+                        "VS Code"
+                    ]
+                }
+            ],
+
+            detail: [
+                {
+                    title: "Key Features",
+                    data: [
+                        {
+                            title: "Zero-Login Guide Workspace",
+                            description:
+                                "Designed an instant-access mobile-first directory for all 13 CSE Project Guides so faculty can open their student roster and record daily attendance without credential friction."
+                        },
+
+                        {
+                            title: "Strict Attendance Locking",
+                            description:
+                                "Implemented automatic post-submission locking on guide attendance records so submitted logs cannot be altered by unauthorized users, restricting edits exclusively to the HOD."
+                        },
+
+                        {
+                            title: "One-Tap WhatsApp Absentee Reporting",
+                            description:
+                                "Built an automated report formatter with instant WhatsApp sharing and clipboard copy that generates structured daily absentee summaries with student names, project titles, and remarks."
+                        },
+
+                        {
+                            title: "Session-Based HOD / Admin Portal",
+                            description:
+                                "Implemented JWT authentication backed by sessionStorage so closing the browser automatically resets the session back to the public faculty directory for shared-device security."
+                        },
+
+                        {
+                            title: "HOD Overrides & Smart Student Filters",
+                            description:
+                                "Enabled HOD attendance overrides with 'Edited by HOD' audit tags alongside quick filter pills for Attendance Shortage (<75%) and Zeroth Review absentees."
+                        },
+
+                        {
+                            title: "Monday-to-Friday Excel Export",
+                            description:
+                                "Integrated SheetJS (xlsx) to generate clean institutional attendance spreadsheets across custom date ranges while automatically excluding weekends."
+                        }
+                    ]
+                },
+
+                {
+                    title: "Challenges",
+                    data: [
+                        {
+                            title: "Mobile-First Touch Ergonomics",
+                            description:
+                                "Designing an attendance interface usable one-handed on smartphones required replacing dense desktop tables with responsive touch-friendly student cards and sticky action bars."
+                        },
+
+                        {
+                            title: "Data Integrity & Lock Enforcement",
+                            description:
+                                "Enforcing strict write-once locking for public guide submissions while allowing authenticated HOD overrides required coordinated frontend state locks and backend JWT middleware validation."
+                        },
+
+                        {
+                            title: "Shared-Browser Session Security",
+                            description:
+                                "Ensuring HOD credentials never persisted after closing a tab on shared department computers required migrating token persistence to sessionStorage with automatic fallback routing."
+                        },
+
+                        {
+                            title: "Weekday-Only Institutional Reporting",
+                            description:
+                                "Building dynamic Excel exports across arbitrary date ranges while filtering out Saturday and Sunday columns required custom date-matrix generation in SheetJS."
+                        }
+                    ]
+                }
+            ]
+        }
+    },
 
     {
     title: "Swingo",
@@ -1043,7 +1195,7 @@ export const projectsData: ProjectCardProps[] = [
 
      {
         title: "Customizable AI Voice Assistant",
-        slug: "Nexora AI",
+        slug: "Customizable AI Voice Assistant",
         github: "http://github.com/Surya-7666/AI-Virtual-Assistant",
         live: "https://ai-virtual-assistant-vf7v.onrender.com/signup",
         description:
