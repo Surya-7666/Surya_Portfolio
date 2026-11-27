@@ -436,8 +436,8 @@ export const projectsData: ProjectCardProps[] = [
     {
         title: "PSN Project Attendance & Review Portal",
         slug: "PSN Project Portal",
-        github: "https://github.com/Surya-7666/psn-cse-project-portal",
-        live: "https://your-vercel-url.vercel.app/",
+        github: "https://github.com/Surya-7666/psn-project-portal",
+        live: "https://psn-project-portal.vercel.app/",
         description:
             "A mobile-first institutional MERN stack portal built for the Department of CSE at PSN Institute of Higher Education and Research to streamline final-year project attendance, review tracking, one-tap WhatsApp absentee alerts, HOD administration, and Monday-to-Friday Excel reporting.",
         status: "LIVE",
