@@ -7,6 +7,7 @@ import React from "../assets/images/React.png"
 import SRBilling from "../assets/images/SRBilling.png"
 import Swingo from "../assets/images/Swingo.png";
 import PSNPortal from "../assets/images/PSNPortal.png";
+import AIAgentStudio from "../assets/images/AIAgentStudio.png";
 
 import Ai from "../assets/images/ai.png"
 import { HiAcademicCap } from "react-icons/hi"
