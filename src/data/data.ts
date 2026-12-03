@@ -434,6 +434,162 @@ export const allSkills: AllSkillData[] = [
 
 export const projectsData: ProjectCardProps[] = [
     {
+        title: "AI Agent Studio",
+        slug: "AI Agent Studio",
+        github: "https://github.com/Surya-7666/ai-agent-studio",
+        live: "https://ai-agent-studio-omega.vercel.app/",
+        description:
+            "A full-stack autonomous AI agent orchestration platform enabling users to create custom AI agents, connect Gmail, Google Calendar, Instagram, and LinkedIn via OAuth 2.0, enforce human-in-the-loop approval gateways before real-world execution, and manage usage credits with Razorpay.",
+        status: "LIVE",
+        image: AIAgentStudio,
+
+        techStack: [
+            "React.js",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "Firebase Authentication",
+            "Gemini API",
+            "OAuth 2.0",
+            "Razorpay",
+            "Cloudinary",
+            "Tailwind CSS",
+            "Vite"
+        ],
+
+        productDetail: {
+            description: [
+                "AI Agent Studio is a full-stack autonomous multi-app AI orchestration platform designed to let users build, customize, and deploy intelligent AI agents capable of executing real-world workflows across productivity and social platforms.",
+                "The platform integrates Google Gemini AI with live search grounding, Firebase Google Authentication, MongoDB Atlas persistence, Cloudinary media management, and Razorpay credit top-ups in a unified SaaS architecture.",
+                "Users can connect external accounts—including Gmail, Google Calendar, Instagram Graph API, and LinkedIn—through secure OAuth 2.0 gateways so agents can draft emails, schedule calendar events, and publish social media posts.",
+                "To guarantee safe autonomous operation, AI Agent Studio implements a supervised human-in-the-loop approval gateway that intercepts sensitive write actions for explicit user confirmation before execution.",
+                "The primary objective of the platform is to bridge conversational AI with real-world cross-platform execution while maintaining strict user oversight, encrypted token handling, and transparent credit-based billing."
+            ],
+
+            techStack: [
+                {
+                    title: "Frontend",
+                    data: [
+                        "React.js",
+                        "React Router",
+                        "Tailwind CSS",
+                        "Vite",
+                        "Axios",
+                        "Firebase Authentication",
+                        "Lucide React"
+                    ]
+                },
+
+                {
+                    title: "Backend",
+                    data: [
+                        "Node.js",
+                        "Express.js",
+                        "REST API",
+                        "Gemini API",
+                        "OAuth 2.0",
+                        "Firebase Admin SDK",
+                        "Razorpay",
+                        "Cloudinary"
+                    ]
+                },
+
+                {
+                    title: "Database",
+                    data: [
+                        "MongoDB Atlas",
+                        "Mongoose"
+                    ]
+                },
+
+                {
+                    title: "Tools",
+                    data: [
+                        "Git",
+                        "GitHub",
+                        "Vercel",
+                        "Render",
+                        "Postman",
+                        "VS Code"
+                    ]
+                }
+            ],
+
+            detail: [
+                {
+                    title: "Key Features",
+                    data: [
+                        {
+                            title: "Custom AI Agent Builder",
+                            description:
+                                "Enables users to create and configure specialized AI agents with custom system instructions, personas, and real-time Gemini API reasoning with Google Search grounding."
+                        },
+
+                        {
+                            title: "Multi-Platform OAuth 2.0 Gateway",
+                            description:
+                                "Integrated secure OAuth 2.0 flows for Google Workspace (Gmail & Google Calendar), Instagram Graph API, and LinkedIn so agents can interact directly with connected user accounts."
+                        },
+
+                        {
+                            title: "Human-in-the-Loop Approval Gateways",
+                            description:
+                                "Built an interactive execution approval system that pauses outbound write actions—such as sending emails, scheduling meetings, or publishing social posts—until the user reviews and approves them."
+                        },
+
+                        {
+                            title: "Razorpay Credit Wallet System",
+                            description:
+                                "Integrated Razorpay payment checkout with backend signature verification and real-time credit balance tracking to meter AI agent runs and tool executions."
+                        },
+
+                        {
+                            title: "Cloud Media & Chat History Persistence",
+                            description:
+                                "Combined Cloudinary media uploads with MongoDB Atlas storage to maintain persistent multi-agent chat sessions, workflow logs, and connected channel statuses."
+                        },
+
+                        {
+                            title: "Dual-Cloud Production Architecture",
+                            description:
+                                "Deployed the React + Vite SPA on Vercel with SPA rewrite routing and the Express + Node.js API server on Render with origin-validated CORS and Firebase token verification."
+                        }
+                    ]
+                },
+
+                {
+                    title: "Challenges",
+                    data: [
+                        {
+                            title: "Multi-Provider OAuth 2.0 Callback Synchronization",
+                            description:
+                                "Coordinating redirect URIs, state verification, and token persistence across Google Cloud, Meta Developers, and LinkedIn Developer portals between local and Render production environments required unified callback routing."
+                        },
+
+                        {
+                            title: "Supervised Action Interception",
+                            description:
+                                "Designing a workflow where Gemini tool calls pause cleanly for user approval in the UI before dispatching authenticated API requests to Gmail, Calendar, Instagram, or LinkedIn required stateful action queues."
+                        },
+
+                        {
+                            title: "Cross-Origin Deployment & Auth Security",
+                            description:
+                                "Configuring Firebase Authentication authorized domains, strict origin-trimmed Express CORS policies, and Razorpay webhook/payment verification across Vercel and Render required coordinated environment management."
+                        },
+
+                        {
+                            title: "Real-Time Credit Metering",
+                            description:
+                                "Ensuring accurate credit deductions per agent execution alongside atomic wallet top-ups via Razorpay required synchronized frontend wallet state and backend transaction validation."
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    
+    {
         title: "PSN Project Attendance & Review Portal",
         slug: "PSN Project Portal",
         github: "https://github.com/Surya-7666/psn-project-portal",
